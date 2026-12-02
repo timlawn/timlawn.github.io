@@ -7,6 +7,7 @@ excerpt: ''
 date: 2024-06-12
 venue: 'Communications Biology'
 paperurl: 'https://timlawn.github.io/files/lawn-2024-transdiagnostic-normative-modeling.pdf'
+doi: '10.1038/s42003-024-06391-3'
 citation: 'Lawn, T., Giacomel, A., Martins, D., et al. (2024). Normative modeling of molecular-based functional circuits captures clinical heterogeneity transdiagnostically in psychiatric patients. <i>Communications Biology</i>, 7, 728.'
 ---
 

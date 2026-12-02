@@ -7,6 +7,7 @@ excerpt: ''
 date: 2023-06-01
 venue: 'Neuroscience and Biobehavioral Reviews'
 paperurl: 'https://timlawn.github.io/files/lawn-2023-neurotransmitters-to-networks.pdf'
+doi: '10.1016/j.neubiorev.2023.105193'
 citation: 'Lawn, T., Howard, M.A., Turkheimer, F., et al. (2023). From neurotransmitters to networks: Transcending organizational hierarchies with molecular-informed functional imaging. <i>Neuroscience and Biobehavioral Reviews</i>.'
 ---
 

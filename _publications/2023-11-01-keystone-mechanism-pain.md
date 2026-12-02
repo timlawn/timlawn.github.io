@@ -7,6 +7,7 @@ excerpt: ''
 date: 2023-11-01
 venue: 'Brain, Behavior, and Immunity'
 paperurl: 'https://timlawn.github.io/files/lawn-2023-keystone-mechanism-pain.pdf'
+doi: '10.1016/j.bbi.2023.08.018'
 citation: 'Lawn, T., Sendel, M., Baron, R., Vollert, J., et al. (2023). Beyond biopsychosocial: The keystone mechanism theory of pain. <i>Brain, Behavior, and Immunity</i>.'
 ---
 

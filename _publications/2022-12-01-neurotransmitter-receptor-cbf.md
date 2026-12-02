@@ -7,6 +7,7 @@ excerpt: ''
 date: 2022-12-01
 venue: 'Human Brain Mapping'
 paperurl: 'https://timlawn.github.io/files/lawn-2022-neurotransmitter-receptor-cbf.pdf'
+doi: '10.1002/hbm.25999'
 citation: 'Vamvakas, A., Lawn, T., Veronese, M., Williams, S.C.R., Tsougos, I., & Howard, M.A. (2022). Neurotransmitter receptor densities are associated with changes in regional Cerebral blood flow during clinical ongoing pain. <i>Human Brain Mapping</i>, 43(17), 5235-5249.'
 ---
 

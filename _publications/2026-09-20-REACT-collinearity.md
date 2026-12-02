@@ -7,6 +7,7 @@ excerpt: ''
 date: 2026-09-20
 venue: 'Human Brain Mapping'
 paperurl: 'https://timlawn.github.io/files/lawn-2026-REACT-collinearity.pdf'
+doi: '10.1002/hbm.70645'
 citation: 'Lawn, T., Nakuci, J., Williams, S.C.R., Turkheimer, F., & Mehta, M.A. (2026). Spatial collinearity constrains multivariate molecular-enriched network estimation. <i>Human Brain Mapping</i>, 47(14), e70645. doi:10.1002/hbm.70645'
 ---
 

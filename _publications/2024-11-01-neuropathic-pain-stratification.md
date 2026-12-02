@@ -7,6 +7,7 @@ excerpt: ''
 date: 2024-11-01
 venue: 'Journal of Neurochemistry'
 paperurl: 'https://timlawn.github.io/files/lawn-2024-neuropathic-pain-stratification.pdf'
+doi: '10.1111/jnc.15798'
 citation: 'Soliman, N., Kersebaum, D., Lawn, T., Sachau, J., Sendel, M., & Vollert, J. (2024). Improving neuropathic pain treatment–by rigorous stratification from bench to bedside. <i>Journal of Neurochemistry</i>, 168(11), 3699-3714.'
 ---
 

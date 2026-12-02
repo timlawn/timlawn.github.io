@@ -17,6 +17,12 @@ main:
     
   - title: "CV"
     url: /cv/
-    
+
+  - title: "Students"
+    url: /students/
+
+  - title: "Contact"
+    url: /contact/
+
   # - title: "Guide"
   #   url: /markdown/

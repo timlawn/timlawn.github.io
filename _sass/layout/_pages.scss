@@ -1,0 +1,324 @@
+/* ==========================================================================
+   CV, PUBLICATIONS, BLOG, STUDENTS AND CONTACT PAGES
+   ========================================================================== */
+
+.archive {
+  --muted: color-mix(in srgb, var(--global-text-color) 76%, var(--global-bg-color));
+  --rule: color-mix(in srgb, var(--global-text-color) 18%, var(--global-bg-color));
+
+  .section-label {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 3.2em 0 1.6em;
+    padding: 0;
+    border: 0;
+    font: 500 15px/1 "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #8b969d;
+
+    &::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: currentColor;
+      opacity: 0.45;
+    }
+  }
+
+  .section-label:first-child,
+  .pub-list .section-label:first-child {
+    margin-top: 1.2em;
+  }
+}
+
+html[data-theme="dark"] .archive .section-label {
+  color: #b4bbc0;
+}
+
+/* CV timeline
+   ========================================================================== */
+
+.archive .timeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 32px;
+  margin: 1.5em 0 0;
+  padding: 0;
+  list-style: none;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 158px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--rule);
+  }
+
+  li {
+    margin: 0;
+    text-align: center;
+  }
+
+  p {
+    margin: 0 0 0.25em;
+  }
+}
+
+.archive .timeline__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 130px;
+  max-width: 240px;
+  margin: 0 auto 22px;
+
+  img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+
+  .on-dark {
+    display: none;
+  }
+}
+
+html[data-theme="dark"] .archive .timeline__logo {
+  .on-light { display: none; }
+  .on-dark { display: block; }
+}
+
+.archive .timeline__dot {
+  display: block;
+  position: relative;
+  width: 14px;
+  height: 14px;
+  margin: 0 auto 18px;
+  box-sizing: border-box;
+  border: 2px solid var(--muted);
+  border-radius: 50%;
+  background: var(--global-bg-color);
+}
+
+.archive .timeline__now .timeline__dot {
+  border-color: var(--global-link-color);
+  background: var(--global-link-color);
+}
+
+.archive .timeline__years {
+  font-size: 0.8em;
+  color: var(--muted);
+}
+
+.archive .timeline__place {
+  font-size: 1.05em;
+  font-weight: 700;
+}
+
+.archive .timeline__role {
+  font-size: 0.9em;
+}
+
+/* Publications
+   ========================================================================== */
+
+.archive .pub {
+  margin: 0 0 1.35em;
+  line-height: 1.6;
+
+  a {
+    color: var(--global-link-color);
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.archive .pub__authors {
+  color: var(--muted);
+}
+
+.archive .pub__me {
+  color: var(--global-text-color);
+  font-weight: 700;
+}
+
+.archive .pub__venue {
+  font-style: italic;
+}
+
+.archive .pub__links {
+  margin-left: 0.5em;
+  white-space: nowrap;
+}
+
+/* Blog posts
+   ========================================================================== */
+
+.archive .post-list {
+  margin: 0.4em 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--rule);
+
+  li {
+    margin: 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  a {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 6px 28px;
+    align-items: baseline;
+    padding: 18px 2px;
+    color: var(--global-text-color);
+    text-decoration: none;
+
+    &:hover .post-list__title {
+      color: var(--global-link-color);
+    }
+  }
+}
+
+.archive .post-list__title {
+  font-weight: 600;
+  line-height: 1.4;
+  transition: color 0.15s;
+}
+
+.archive .post-list__mins {
+  grid-row: 1;
+  grid-column: 2;
+  font-size: 0.85em;
+  white-space: nowrap;
+  color: var(--muted);
+}
+
+.archive .post-list__tags {
+  grid-column: 1;
+  font-size: 0.82em;
+  color: var(--muted);
+}
+
+/* Students
+   ========================================================================== */
+
+.archive .people {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    margin: 0 0 1.1em;
+  }
+
+  b,
+  span {
+    display: block;
+  }
+
+  span {
+    font-size: 0.92em;
+    color: var(--muted);
+  }
+
+  .people__next {
+    color: var(--global-text-color);
+  }
+}
+
+.archive .prospective {
+  max-width: 62ch;
+}
+
+/* Contact
+   ========================================================================== */
+
+.archive .contact {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: start;
+  margin-top: 0.2em;
+
+  p,
+  address {
+    margin: 0 0 1.1em;
+    line-height: 1.6;
+  }
+
+  address {
+    font-style: normal;
+  }
+
+  iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+  }
+}
+
+.archive .timeline a,
+.archive .people a,
+.archive .prospective a,
+.archive .contact a {
+  color: var(--global-link-color);
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+/* Small screens
+   ========================================================================== */
+
+@media (max-width: 760px) {
+  .archive .timeline {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 34px;
+    padding-left: 28px;
+
+    &::before {
+      top: 0;
+      bottom: 0;
+      left: 6px;
+      right: auto;
+      width: 2px;
+      height: auto;
+    }
+
+    li {
+      position: relative;
+      text-align: left;
+    }
+  }
+
+  .archive .timeline__logo {
+    justify-content: flex-start;
+    height: 100px;
+    max-width: 220px;
+    margin: 0 0 14px;
+  }
+
+  .archive .timeline__dot {
+    position: absolute;
+    top: 43px;
+    left: -28px;
+    margin: 0;
+  }
+
+  .archive .contact {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

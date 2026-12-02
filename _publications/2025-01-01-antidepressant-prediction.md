@@ -7,6 +7,7 @@ excerpt: ''
 date: 2025-01-01
 venue: 'bioRxiv (Preprint)'
 paperurl: 'https://timlawn.github.io/files/lawn-2025-antidepressant-prediction.pdf'
+doi: '10.1101/2025.07.02.662710'
 citation: 'Tolle, H.M., Luppi, A.I., Lawn, T., Roseman, L., Nutt, D., Carhart-Harris, R.L., & Mediano, P.A.M. (2025). Accurate and Interpretable Prediction of Antidepressant Treatment Response from Receptor-informed Neuroimaging. <i>bioRxiv</i>.'
 ---
 

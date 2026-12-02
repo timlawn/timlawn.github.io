@@ -7,6 +7,7 @@ excerpt: ''
 date: 2026-03-18
 venue: 'Imaging Neuroscience'
 paperurl: 'https://timlawn.github.io/files/lawn-2026-molecular-specificity.pdf'
+doi: '10.1162/imag.a.1175'
 citation: 'Lawn, T., & Mehta, M.A. (2026). Towards molecular selectivity in pharmacoimaging: Comment on van den Bosch and Cools. <i>Imaging Neuroscience</i>, 4, IMAG.a.1175. doi:10.1162/imag.a.1175'
 ---
 

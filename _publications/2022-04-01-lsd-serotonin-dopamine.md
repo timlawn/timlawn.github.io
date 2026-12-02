@@ -7,6 +7,7 @@ excerpt: ''
 date: 2022-04-01
 venue: 'Psychopharmacology'
 paperurl: 'https://timlawn.github.io/files/lawn-2022-lsd-serotonin-dopamine.pdf'
+doi: '10.1007/s00213-022-06117-5'
 citation: 'Lawn, T., Dipasquale, O., Vamvakas, A., et al. (2022). Differential contributions of serotonergic and dopaminergic functional connectivity to the phenomenology of LSD. <i>Psychopharmacology</i>.'
 ---
 

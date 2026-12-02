@@ -6,27 +6,39 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
+{% if site.author.googlescholar %}
+  <p>You can also find my articles on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.</p>
 {% endif %}
 
+{% assign me = site.author.citation_name %}
+{% assign marked = '<span class="pub__me">' | append: me | append: '</span>' %}
+{% assign pubs = site.publications | sort: 'date' | reverse %}
+{% assign current_year = '' %}
 
-
+<div class="pub-list">
+{% for post in pubs %}
+  {% assign year = post.date | date: '%Y' %}
+  {% if year != current_year %}
+    <h2 class="section-label">{{ year }}</h2>
+    {% assign current_year = year %}
+  {% endif %}
+  {% assign authors = post.citation | split: ' (' | first %}
+  {% assign last = post.title | slice: -1 %}
+  {% assign pdf = post.paperurl | default: '' %}
+  {% assign doi = post.doi | default: '' %}
+  <p class="pub">
+    <span class="pub__authors">{% if me %}{{ authors | replace: me, marked }}{% else %}{{ authors }}{% endif %}:</span>
+    {{ post.title }}{% unless last == '?' or last == '.' or last == '!' %}.{% endunless %}
+    <span class="pub__venue">{{ post.venue }}</span> ({{ year }})
+    {% if doi != '' or pdf != '' %}
+      <span class="pub__links">
+        {% if doi != '' %}<a href="https://doi.org/{{ doi }}">Link</a>{% endif %}
+        {% if doi != '' and pdf != '' %} · {% endif %}
+        {% if pdf != '' %}<a href="{{ pdf }}">PDF</a>{% endif %}
+      </span>
+    {% endif %}
+  </p>
+{% endfor %}
+</div>

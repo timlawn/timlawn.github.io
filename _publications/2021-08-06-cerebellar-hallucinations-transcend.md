@@ -7,6 +7,7 @@ excerpt: ''
 date: 2021-08-06
 venue: 'Cortex'
 paperurl: 'https://timlawn.github.io/files/lawn-2021-cerebellar-hallucinations-transcend.pdf'
+doi: '10.1016/j.cortex.2021.07.010'
 citation: 'Lawn, T., & ffytche, D. (2021). Cerebellar involvement in hallucinations may transcend clinical conditions and perceptual modalities. <i>Cortex</i>.'
 ---
 

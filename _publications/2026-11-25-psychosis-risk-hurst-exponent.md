@@ -7,6 +7,7 @@ excerpt: ''
 date: 2026-11-25
 venue: 'bioRxiv (Preprint)'
 paperurl: 'https://www.biorxiv.org/content/10.64898/2026.11.24.768831v1.full.pdf'
+doi: '10.64898/2026.11.24.768831'
 citation: 'Li, Z., Varvari, I., Cullen, A. E., ... Lawn, T., ... McCutcheon, R., & McGuire, P. (2026). Excitation/Inhibition Balance in People at Clinical High Risk for Psychosis: A Functional MRI Study. <i>bioRxiv</i>. doi:10.64898/2026.11.24.768831'
 ---
 

@@ -7,6 +7,7 @@ excerpt: ''
 date: 2023-05-01
 venue: 'NeuroImage'
 paperurl: 'https://timlawn.github.io/files/lawn-2023-propofol-molecular-networks.pdf'
+doi: '10.1016/j.neuroimage.2023.120018'
 citation: 'Lawn, T., Martins, D., O&apos;Daly, O., Williams, S., Howard, M., & Dipasquale, O. (2023). The effects of propofol anaesthesia on molecular-enriched networks during resting-state and naturalistic listening. <i>NeuroImage</i>, 271, 120018.'
 ---
 

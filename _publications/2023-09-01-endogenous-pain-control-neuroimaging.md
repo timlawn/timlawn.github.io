@@ -7,6 +7,7 @@ excerpt: ''
 date: 2023-09-01
 venue: 'Current Opinion in Supportive and Palliative Care'
 paperurl: 'https://timlawn.github.io/files/lawn-2023-endogenous-pain-control.pdf'
+doi: '10.1097/spc.0000000000000653'
 citation: 'Howard, M.A., Lawn, T., & Kowalczyk, O.S. (2023). Harnessing the power of endogenous pain control mechanisms for novel therapeutics: how might innovations in neuroimaging help? <i>Current Opinion in Supportive and Palliative Care</i>, 17(3), 150-155.'
 ---
 
